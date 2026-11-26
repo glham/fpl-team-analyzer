@@ -79,36 +79,36 @@ event,home,away,started
 8,Liverpool,Brighton,True
 8,Man Utd,Bournemouth,True
 8,Sunderland,Leeds,True
-9,Chelsea,Man Utd,False
-9,Bournemouth,Leeds,False
-9,Brentford,Nott'm Forest,False
-9,Coventry City,Sunderland,False
-9,Hull City,Ipswich Town,False
-9,Man City,Brighton,False
-9,Spurs,Crystal Palace,False
-9,Aston Villa,Fulham,False
-9,Liverpool,Arsenal,False
-9,Newcastle,Everton,False
-10,Everton,Coventry City,False
-10,Leeds,Spurs,False
-10,Arsenal,Hull City,False
-10,Fulham,Newcastle,False
-10,Nott'm Forest,Man City,False
-10,Brighton,Brentford,False
-10,Crystal Palace,Liverpool,False
-10,Ipswich Town,Bournemouth,False
-10,Sunderland,Chelsea,False
-10,Man Utd,Aston Villa,False
-11,Man City,Fulham,False
-11,Aston Villa,Sunderland,False
-11,Bournemouth,Nott'm Forest,False
-11,Chelsea,Leeds,False
-11,Coventry City,Crystal Palace,False
-11,Spurs,Ipswich Town,False
-11,Newcastle,Arsenal,False
-11,Hull City,Brighton,False
-11,Liverpool,Man Utd,False
-11,Brentford,Everton,False
+9,Chelsea,Man Utd,True
+9,Bournemouth,Leeds,True
+9,Brentford,Nott'm Forest,True
+9,Coventry City,Sunderland,True
+9,Hull City,Ipswich Town,True
+9,Man City,Brighton,True
+9,Spurs,Crystal Palace,True
+9,Aston Villa,Fulham,True
+9,Liverpool,Arsenal,True
+9,Newcastle,Everton,True
+10,Everton,Coventry City,True
+10,Leeds,Spurs,True
+10,Arsenal,Hull City,True
+10,Fulham,Newcastle,True
+10,Nott'm Forest,Man City,True
+10,Brighton,Brentford,True
+10,Crystal Palace,Liverpool,True
+10,Ipswich Town,Bournemouth,True
+10,Sunderland,Chelsea,True
+10,Man Utd,Aston Villa,True
+11,Man City,Fulham,True
+11,Aston Villa,Sunderland,True
+11,Bournemouth,Nott'm Forest,True
+11,Chelsea,Leeds,True
+11,Coventry City,Crystal Palace,True
+11,Spurs,Ipswich Town,True
+11,Newcastle,Arsenal,True
+11,Hull City,Brighton,True
+11,Liverpool,Man Utd,True
+11,Brentford,Everton,True
 12,Nott'm Forest,Chelsea,False
 12,Leeds,Coventry City,False
 12,Man Utd,Brentford,False
@@ -153,9 +153,9 @@ event,home,away,started
 16,Bournemouth,Coventry City,False
 16,Leeds,Fulham,False
 16,Man City,Hull City,False
-16,Nott'm Forest,Everton,False
 16,Liverpool,Spurs,False
 16,Brighton,Ipswich Town,False
+16,Nott'm Forest,Everton,False
 16,Sunderland,Crystal Palace,False
 16,Arsenal,Man Utd,False
 16,Chelsea,Aston Villa,False
@@ -199,36 +199,36 @@ event,home,away,started
 20,Ipswich Town,Coventry City,False
 20,Leeds,Man City,False
 20,Man Utd,Newcastle,False
-21,Aston Villa,Man Utd,False
-21,Bournemouth,Ipswich Town,False
-21,Brentford,Brighton,False
-21,Chelsea,Sunderland,False
 21,Coventry City,Everton,False
+21,Chelsea,Sunderland,False
 21,Hull City,Arsenal,False
 21,Liverpool,Crystal Palace,False
 21,Man City,Nott'm Forest,False
 21,Newcastle,Fulham,False
+21,Aston Villa,Man Utd,False
+21,Bournemouth,Ipswich Town,False
 21,Spurs,Leeds,False
+21,Brentford,Brighton,False
+22,Fulham,Aston Villa,False
+22,Ipswich Town,Hull City,False
 22,Arsenal,Newcastle,False
 22,Brighton,Man City,False
 22,Crystal Palace,Spurs,False
 22,Everton,Brentford,False
-22,Fulham,Aston Villa,False
-22,Ipswich Town,Hull City,False
-22,Leeds,Chelsea,False
-22,Man Utd,Liverpool,False
 22,Nott'm Forest,Bournemouth,False
 22,Sunderland,Coventry City,False
+22,Man Utd,Liverpool,False
+22,Leeds,Chelsea,False
+23,Liverpool,Everton,False
 23,Aston Villa,Ipswich Town,False
-23,Bournemouth,Fulham,False
-23,Brentford,Man Utd,False
+23,Newcastle,Brighton,False
 23,Chelsea,Nott'm Forest,False
+23,Bournemouth,Fulham,False
 23,Coventry City,Leeds,False
 23,Hull City,Crystal Palace,False
-23,Liverpool,Everton,False
-23,Man City,Arsenal,False
-23,Newcastle,Brighton,False
 23,Spurs,Sunderland,False
+23,Man City,Arsenal,False
+23,Brentford,Man Utd,False
 24,Arsenal,Liverpool,False
 24,Brighton,Hull City,False
 24,Crystal Palace,Coventry City,False
