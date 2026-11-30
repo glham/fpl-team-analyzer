@@ -109,16 +109,16 @@ event,home,away,started
 11,Hull City,Brighton,True
 11,Liverpool,Man Utd,True
 11,Brentford,Everton,True
-12,Nott'm Forest,Chelsea,False
-12,Leeds,Coventry City,False
-12,Man Utd,Brentford,False
-12,Ipswich Town,Aston Villa,False
-12,Everton,Liverpool,False
-12,Brighton,Newcastle,False
-12,Crystal Palace,Hull City,False
-12,Fulham,Bournemouth,False
-12,Sunderland,Spurs,False
-12,Arsenal,Man City,False
+12,Nott'm Forest,Chelsea,True
+12,Leeds,Coventry City,True
+12,Man Utd,Brentford,True
+12,Ipswich Town,Aston Villa,True
+12,Everton,Liverpool,True
+12,Brighton,Newcastle,True
+12,Crystal Palace,Hull City,True
+12,Fulham,Bournemouth,True
+12,Sunderland,Spurs,True
+12,Arsenal,Man City,True
 13,Coventry City,Ipswich Town,False
 13,Chelsea,Crystal Palace,False
 13,Hull City,Nott'm Forest,False
